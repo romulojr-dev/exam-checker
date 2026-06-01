@@ -1,0 +1,22 @@
+{
+    "pageDimensions": [1914, 2475],
+    "bubbleDimensions": [103, 103],
+    "fieldBlocks": {
+        "Student_ID": {
+            "fieldType": "QTYPE_INT",
+            "fieldLabels": ["d1", "d2", "d3", "d4", "d5"],
+            "direction": "vertical",
+            "origin": [1083, 989],
+            "bubblesGap": 124,
+            "labelsGap": 104
+        },
+        "Questions_1_to_10": {
+            "fieldType": "QTYPE_MCQ4",
+            "fieldLabels": ["q1", "q2", "q3", "q4", "q5", "q6", "q7", "q8", "q9", "q10"],
+            "direction": "horizontal",
+            "origin": [442, 665],
+            "bubblesGap": 103,
+            "labelsGap": 138
+        }
+    }
+}

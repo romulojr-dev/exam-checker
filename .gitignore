@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+inputs/temp/
+outputs/temp/
+OMRChecker/__pycache__/
+OMRChecker/outputs/
+OMRChecker/inputs/temp/
+OMRChecker/outputs_tmp/
